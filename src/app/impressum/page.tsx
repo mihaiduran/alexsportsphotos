@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: "Impressum", description: "Impressum 
 
 export default function Page() {
   return (
-<main id="inhalt" className="legal-copy py-14 pb-[90px] mx-auto w-[min(1180px,calc(100%_-_2_*_clamp(20px,5vw,48px)))]">
+<main id="inhalt" className="flex-1 legal-copy py-14 pb-[90px] mx-auto w-[min(1180px,calc(100%_-_2_*_clamp(20px,5vw,48px)))]">
   <h1>Impressum</h1>
   <h2>Angaben nach § 5 DDG</h2>
   <p>Alexandru Petru Grosu<br />Alexsportsphotos<br />Offinger Straße 1<br />86156 Augsburg</p>

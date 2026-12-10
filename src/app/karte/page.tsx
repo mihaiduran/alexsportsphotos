@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: "Alexandru Grosu", description: "Hand
 
 export default function Page() {
   return (
-<main id="inhalt" className="min-h-screen pt-14 pb-[72px] relative overflow-hidden bg-court-deep text-paper [&>svg]:top-1/2 [&>svg]:right-0 [&>svg]:h-[125%] [&>svg]:w-auto [&>svg]:-translate-y-1/2 [&>svg]:opacity-25 [&>svg]:desktop:opacity-40">
+<main id="inhalt" className="flex-1 min-h-screen pt-14 pb-[72px] relative overflow-hidden bg-court-deep text-paper [&>svg]:top-1/2 [&>svg]:right-0 [&>svg]:h-[125%] [&>svg]:w-auto [&>svg]:-translate-y-1/2 [&>svg]:opacity-25 [&>svg]:desktop:opacity-40">
   <CourtLines />
   <div className="mx-auto w-[min(1180px,calc(100%_-_2_*_clamp(20px,5vw,48px)))] relative max-w-[520px] [&>h1]:mb-4 [&>h1]:text-[clamp(3.2rem,13vw,5.2rem)] [&>h1]:leading-[.9]">
     <h1>Alexandru Grosu</h1>

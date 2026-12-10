@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: "Datenschutz", description: "Datensch
 
 export default function Page() {
   return (
-<main id="inhalt" className="legal-copy py-14 pb-[90px] mx-auto w-[min(1180px,calc(100%_-_2_*_clamp(20px,5vw,48px)))]">
+<main id="inhalt" className="flex-1 legal-copy py-14 pb-[90px] mx-auto w-[min(1180px,calc(100%_-_2_*_clamp(20px,5vw,48px)))]">
   <h1>Datenschutz</h1>
   <h2>Verantwortlicher</h2>
   <p>Alexandru Petru Grosu, Alexsportsphotos, Offinger Straße 1, 86156 Augsburg<br />E-Mail: <a href="mailto:kontakt@alexsportsphotos.de">kontakt@alexsportsphotos.de</a></p>

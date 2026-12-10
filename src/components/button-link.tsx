@@ -15,7 +15,7 @@ const variants = {
 };
 
 export function ButtonLink({ href, variant = "primary", compact = false, className = "", ...props }: Props) {
-  const classes = `inline-block rounded-[3px] border-2 font-semibold no-underline transition-colors ${compact ? "px-3 py-2.5 text-[.9rem] desktop:px-[22px] desktop:py-3 desktop:text-base" : "px-[18px] py-3.5 text-base desktop:px-6 desktop:py-4 desktop:text-[1.1rem]"} ${variants[variant]} ${className}`;
+  const classes = `motion-button inline-block rounded-[3px] border-2 font-semibold no-underline transition-colors ${compact ? "px-3 py-2.5 text-[.9rem] desktop:px-[22px] desktop:py-3 desktop:text-base" : "px-[18px] py-3.5 text-base desktop:px-6 desktop:py-4 desktop:text-[1.1rem]"} ${variants[variant]} ${className}`;
   if (href.startsWith("/") && !props.download) {
     return <Link href={href} className={classes} {...props} />;
   }

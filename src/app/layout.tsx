@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SiteHeader } from "@/components/site-header";
+import { SiteMotion } from "@/components/site-motion";
 import { SiteFooter } from "@/components/site-footer";
 import { site } from "@/lib/site";
 import "./globals.css";
@@ -26,8 +27,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <head><link rel="preload" href="/fonts/bigshoulders-800.woff2" as="font" type="font/woff2" crossOrigin="anonymous" /></head>
       <body className="flex min-h-dvh flex-col">
         <a href="#inhalt" className="absolute -top-20 left-3 z-[100] bg-accent px-3.5 py-2.5 font-semibold text-court focus:top-3">Zum Inhalt springen</a>
+        <SiteMotion />
         <SiteHeader />
-        <div className="flex-1">{children}</div>
+        {children}
         <SiteFooter />
       </body>
     </html>
